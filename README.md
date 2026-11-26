@@ -12,10 +12,10 @@
 - STM32
 - Raspberry Pi
 ### Software
-- C / C++
+- C
 - Python
 - Linux
-- Openclaw
+- Hermes
 ---
 
 ## 🌍 Portfolio
